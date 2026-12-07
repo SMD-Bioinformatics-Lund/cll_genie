@@ -130,7 +130,7 @@ LYMPHOTRACK_RESULTS_DIR=/path/to/analysis/input
 ```
 
 Compose additionally requires `CLL_GENIE_VERSION` set to the value in `version.py`
-(currently `v1.2.0`); the development image adds `-dev`. The installers derive this
+(currently `v1.2.1`); the development image adds `-dev`. The installers derive this
 version automatically.
 
 For development Compose, also pass `--env-file .env_dev` so all deployment settings are interpolated from that file.
