@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.1 — 2026-12-07
+
+- Update `smd-reports` from 0.7.0 to 0.8.0.
+
 ## v1.2.0 — 2026-11-13
 
 - Adopt `smd-reports 0.7.0` with themed sequence details, application/accreditation logos, SMD contact information, and numbered references. Existing saved reports remain readable.
